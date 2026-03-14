@@ -7,6 +7,14 @@
 	objects = {
 
 /* Begin PBXFileReference section */
+		B9A1EE7C2F64CCC4008B18A1 /* FocusDirection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusDirection.swift; sourceTree = "<group>"; };
+		B9A1EE7D2F64CCEC008B18A1 /* KeybindingAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeybindingAction.swift; sourceTree = "<group>"; };
+		B9A1EE7E2F64CDC7008B18A1 /* Keybinding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keybinding.swift; sourceTree = "<group>"; };
+		B9A1EE7F2F64D1CC008B18A1 /* KeybindingMap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeybindingMap.swift; sourceTree = "<group>"; };
+		B9A1EE802F64D60B008B18A1 /* Window.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Window.swift; sourceTree = "<group>"; };
+		B9A1EE812F64D799008B18A1 /* WindowRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowRepositoryProtocol.swift; sourceTree = "<group>"; };
+		B9A1EE822F64D8F7008B18A1 /* FocusService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusService.swift; sourceTree = "<group>"; };
+		B9A1EE832F64E174008B18A1 /* AXWindowRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AXWindowRepository.swift; sourceTree = "<group>"; };
 		B9D3F1742F64CAEA00F265D9 /* FocusShift.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FocusShift.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -29,11 +37,147 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		B9A1EE6C2F64CC77008B18A1 /* App */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		B9A1EE6D2F64CC77008B18A1 /* Interfaces */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Interfaces;
+			sourceTree = "<group>";
+		};
+		B9A1EE6E2F64CC77008B18A1 /* UseCases */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = UseCases;
+			sourceTree = "<group>";
+		};
+		B9A1EE6F2F64CC77008B18A1 /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				B9A1EE6D2F64CC77008B18A1 /* Interfaces */,
+				B9A1EE6E2F64CC77008B18A1 /* UseCases */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		B9A1EE702F64CC77008B18A1 /* Entities */ = {
+			isa = PBXGroup;
+			children = (
+				B9A1EE802F64D60B008B18A1 /* Window.swift */,
+				B9A1EE7F2F64D1CC008B18A1 /* KeybindingMap.swift */,
+			);
+			path = Entities;
+			sourceTree = "<group>";
+		};
+		B9A1EE712F64CC77008B18A1 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				B9A1EE812F64D799008B18A1 /* WindowRepositoryProtocol.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		B9A1EE722F64CC77008B18A1 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B9A1EE822F64D8F7008B18A1 /* FocusService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		B9A1EE732F64CC77008B18A1 /* ValueObjects */ = {
+			isa = PBXGroup;
+			children = (
+				B9A1EE7E2F64CDC7008B18A1 /* Keybinding.swift */,
+				B9A1EE7D2F64CCEC008B18A1 /* KeybindingAction.swift */,
+				B9A1EE7C2F64CCC4008B18A1 /* FocusDirection.swift */,
+			);
+			path = ValueObjects;
+			sourceTree = "<group>";
+		};
+		B9A1EE742F64CC77008B18A1 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				B9A1EE702F64CC77008B18A1 /* Entities */,
+				B9A1EE712F64CC77008B18A1 /* Repositories */,
+				B9A1EE722F64CC77008B18A1 /* Services */,
+				B9A1EE732F64CC77008B18A1 /* ValueObjects */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		B9A1EE752F64CC77008B18A1 /* Accessibility */ = {
+			isa = PBXGroup;
+			children = (
+				B9A1EE832F64E174008B18A1 /* AXWindowRepository.swift */,
+			);
+			path = Accessibility;
+			sourceTree = "<group>";
+		};
+		B9A1EE762F64CC77008B18A1 /* Hotkeys */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Hotkeys;
+			sourceTree = "<group>";
+		};
+		B9A1EE772F64CC77008B18A1 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		B9A1EE782F64CC77008B18A1 /* Infrastructure */ = {
+			isa = PBXGroup;
+			children = (
+				B9A1EE752F64CC77008B18A1 /* Accessibility */,
+				B9A1EE762F64CC77008B18A1 /* Hotkeys */,
+				B9A1EE772F64CC77008B18A1 /* Persistence */,
+			);
+			path = Infrastructure;
+			sourceTree = "<group>";
+		};
+		B9A1EE792F64CC77008B18A1 /* MenuBar */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = MenuBar;
+			sourceTree = "<group>";
+		};
+		B9A1EE7A2F64CC77008B18A1 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		B9A1EE7B2F64CC77008B18A1 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				B9A1EE792F64CC77008B18A1 /* MenuBar */,
+				B9A1EE7A2F64CC77008B18A1 /* Settings */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
 		B9D3F16B2F64CAEA00F265D9 = {
 			isa = PBXGroup;
 			children = (
 				B9D3F1762F64CAEA00F265D9 /* FocusShift */,
 				B9D3F1752F64CAEA00F265D9 /* Products */,
+				B9A1EE6C2F64CC77008B18A1 /* App */,
+				B9A1EE6F2F64CC77008B18A1 /* Application */,
+				B9A1EE742F64CC77008B18A1 /* Domain */,
+				B9A1EE782F64CC77008B18A1 /* Infrastructure */,
+				B9A1EE7B2F64CC77008B18A1 /* Presentation */,
 			);
 			sourceTree = "<group>";
 		};
@@ -259,6 +403,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -291,6 +436,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
