@@ -6,7 +6,46 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		B9FF10112F710001008B18A1 /* FocusServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9FF10012F710001008B18A1 /* FocusServiceTests.swift */; };
+		B9FF10122F710001008B18A1 /* KeybindingMapTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9FF10022F710001008B18A1 /* KeybindingMapTests.swift */; };
+		B9FF10132F710001008B18A1 /* KeybindingActionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9FF10032F710001008B18A1 /* KeybindingActionTests.swift */; };
+		B9FF10142F710001008B18A1 /* KeybindingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9FF10042F710001008B18A1 /* KeybindingTests.swift */; };
+		B9FF10152F710001008B18A1 /* WindowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9FF10052F710001008B18A1 /* WindowTests.swift */; };
+		B9A1EE692F64CAFD008B18A1 /* FocusShiftApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9A1EE672F64CAFD008B18A1 /* FocusShiftApp.swift */; };
+		B9A1EED12F677E33008B18A1 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9A1EED02F677E2D008B18A1 /* AppDelegate.swift */; };
+		B9A1EED42F678623008B18A1 /* AppContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9A1EECF2F677CB0008B18A1 /* AppContainer.swift */; };
+		B9A1EED52F678629008B18A1 /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9A1EED22F678177008B18A1 /* SettingsViewModel.swift */; };
+		B9A1EED62F678637008B18A1 /* KeybindingStoreProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9A1EECB2F676DC3008B18A1 /* KeybindingStoreProtocol.swift */; };
+		B9A1EED72F67863A008B18A1 /* HotkeyMonitorProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9A1EECA2F676D4A008B18A1 /* HotkeyMonitorProtocol.swift */; };
+		B9A1EED82F67863D008B18A1 /* ShiftFocusUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9A1EECC2F676E08008B18A1 /* ShiftFocusUseCase.swift */; };
+		B9A1EED92F678643008B18A1 /* Window.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9A1EE802F64D60B008B18A1 /* Window.swift */; };
+		B9A1EEDA2F678647008B18A1 /* KeybindingMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9A1EE7F2F64D1CC008B18A1 /* KeybindingMap.swift */; };
+		B9A1EEDB2F67864E008B18A1 /* WindowRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9A1EE812F64D799008B18A1 /* WindowRepositoryProtocol.swift */; };
+		B9A1EEDC2F678651008B18A1 /* FocusService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9A1EE822F64D8F7008B18A1 /* FocusService.swift */; };
+		B9A1EEDD2F67865D008B18A1 /* Keybinding.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9A1EE7E2F64CDC7008B18A1 /* Keybinding.swift */; };
+		B9A1EEDE2F678660008B18A1 /* KeybindingAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9A1EE7D2F64CCEC008B18A1 /* KeybindingAction.swift */; };
+		B9A1EEDF2F678663008B18A1 /* FocusDirection.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9A1EE7C2F64CCC4008B18A1 /* FocusDirection.swift */; };
+		B9A1EEE02F678666008B18A1 /* AXWindowRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9A1EE832F64E174008B18A1 /* AXWindowRepository.swift */; };
+		B9A1EEE12F678669008B18A1 /* CarbonHotkeyMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9A1EECD2F67749D008B18A1 /* CarbonHotkeyMonitor.swift */; };
+		B9A1EEE22F67866D008B18A1 /* UserDefaultsKeybindingStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9A1EECE2F677AA6008B18A1 /* UserDefaultsKeybindingStore.swift */; };
+		B9A1EEE32F678672008B18A1 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9A1EED32F678378008B18A1 /* SettingsView.swift */; };
+		B9A1EEE62F6787C2008B18A1 /* ConfigureKeybindingsUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9A1EEE52F6787BF008B18A1 /* ConfigureKeybindingsUseCase.swift */; };
+		B9FF00022F700000008B18A1 /* Logging.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9FF00012F700000008B18A1 /* Logging.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B9FF10512F710001008B18A1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B9D3F16C2F64CAEA00F265D9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B9D3F1732F64CAEA00F265D9;
+			remoteInfo = FocusShift;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
+		B9A1EE672F64CAFD008B18A1 /* FocusShiftApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusShiftApp.swift; sourceTree = "<group>"; };
 		B9A1EE7C2F64CCC4008B18A1 /* FocusDirection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusDirection.swift; sourceTree = "<group>"; };
 		B9A1EE7D2F64CCEC008B18A1 /* KeybindingAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeybindingAction.swift; sourceTree = "<group>"; };
 		B9A1EE7E2F64CDC7008B18A1 /* Keybinding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keybinding.swift; sourceTree = "<group>"; };
@@ -15,7 +54,24 @@
 		B9A1EE812F64D799008B18A1 /* WindowRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowRepositoryProtocol.swift; sourceTree = "<group>"; };
 		B9A1EE822F64D8F7008B18A1 /* FocusService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusService.swift; sourceTree = "<group>"; };
 		B9A1EE832F64E174008B18A1 /* AXWindowRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AXWindowRepository.swift; sourceTree = "<group>"; };
+		B9A1EECA2F676D4A008B18A1 /* HotkeyMonitorProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyMonitorProtocol.swift; sourceTree = "<group>"; };
+		B9A1EECB2F676DC3008B18A1 /* KeybindingStoreProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeybindingStoreProtocol.swift; sourceTree = "<group>"; };
+		B9A1EECC2F676E08008B18A1 /* ShiftFocusUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShiftFocusUseCase.swift; sourceTree = "<group>"; };
+		B9A1EECD2F67749D008B18A1 /* CarbonHotkeyMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarbonHotkeyMonitor.swift; sourceTree = "<group>"; };
+		B9A1EECE2F677AA6008B18A1 /* UserDefaultsKeybindingStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefaultsKeybindingStore.swift; sourceTree = "<group>"; };
+		B9A1EECF2F677CB0008B18A1 /* AppContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppContainer.swift; sourceTree = "<group>"; };
+		B9A1EED02F677E2D008B18A1 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		B9A1EED22F678177008B18A1 /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewModel.swift; sourceTree = "<group>"; };
+		B9A1EED32F678378008B18A1 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B9A1EEE52F6787BF008B18A1 /* ConfigureKeybindingsUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfigureKeybindingsUseCase.swift; sourceTree = "<group>"; };
 		B9D3F1742F64CAEA00F265D9 /* FocusShift.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FocusShift.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B9FF00012F700000008B18A1 /* Logging.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Logging.swift; sourceTree = "<group>"; };
+		B9FF10012F710001008B18A1 /* FocusServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusServiceTests.swift; sourceTree = "<group>"; };
+		B9FF10022F710001008B18A1 /* KeybindingMapTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeybindingMapTests.swift; sourceTree = "<group>"; };
+		B9FF10032F710001008B18A1 /* KeybindingActionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeybindingActionTests.swift; sourceTree = "<group>"; };
+		B9FF10042F710001008B18A1 /* KeybindingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeybindingTests.swift; sourceTree = "<group>"; };
+		B9FF10052F710001008B18A1 /* WindowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowTests.swift; sourceTree = "<group>"; };
+		B9FF10412F710001008B18A1 /* FocusShiftTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FocusShiftTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -34,12 +90,23 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		B9FF10312F710001008B18A1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		B9A1EE6C2F64CC77008B18A1 /* App */ = {
 			isa = PBXGroup;
 			children = (
+				B9A1EED02F677E2D008B18A1 /* AppDelegate.swift */,
+				B9A1EECF2F677CB0008B18A1 /* AppContainer.swift */,
+				B9A1EE672F64CAFD008B18A1 /* FocusShiftApp.swift */,
+				B9FF00012F700000008B18A1 /* Logging.swift */,
 			);
 			path = App;
 			sourceTree = "<group>";
@@ -47,6 +114,8 @@
 		B9A1EE6D2F64CC77008B18A1 /* Interfaces */ = {
 			isa = PBXGroup;
 			children = (
+				B9A1EECB2F676DC3008B18A1 /* KeybindingStoreProtocol.swift */,
+				B9A1EECA2F676D4A008B18A1 /* HotkeyMonitorProtocol.swift */,
 			);
 			path = Interfaces;
 			sourceTree = "<group>";
@@ -54,6 +123,8 @@
 		B9A1EE6E2F64CC77008B18A1 /* UseCases */ = {
 			isa = PBXGroup;
 			children = (
+				B9A1EEE52F6787BF008B18A1 /* ConfigureKeybindingsUseCase.swift */,
+				B9A1EECC2F676E08008B18A1 /* ShiftFocusUseCase.swift */,
 			);
 			path = UseCases;
 			sourceTree = "<group>";
@@ -124,6 +195,7 @@
 		B9A1EE762F64CC77008B18A1 /* Hotkeys */ = {
 			isa = PBXGroup;
 			children = (
+				B9A1EECD2F67749D008B18A1 /* CarbonHotkeyMonitor.swift */,
 			);
 			path = Hotkeys;
 			sourceTree = "<group>";
@@ -131,6 +203,7 @@
 		B9A1EE772F64CC77008B18A1 /* Persistence */ = {
 			isa = PBXGroup;
 			children = (
+				B9A1EECE2F677AA6008B18A1 /* UserDefaultsKeybindingStore.swift */,
 			);
 			path = Persistence;
 			sourceTree = "<group>";
@@ -155,6 +228,8 @@
 		B9A1EE7A2F64CC77008B18A1 /* Settings */ = {
 			isa = PBXGroup;
 			children = (
+				B9A1EED32F678378008B18A1 /* SettingsView.swift */,
+				B9A1EED22F678177008B18A1 /* SettingsViewModel.swift */,
 			);
 			path = Settings;
 			sourceTree = "<group>";
@@ -168,10 +243,23 @@
 			path = Presentation;
 			sourceTree = "<group>";
 		};
+		B9FF10202F710001008B18A1 /* FocusShiftTests */ = {
+			isa = PBXGroup;
+			children = (
+				B9FF10012F710001008B18A1 /* FocusServiceTests.swift */,
+				B9FF10022F710001008B18A1 /* KeybindingMapTests.swift */,
+				B9FF10032F710001008B18A1 /* KeybindingActionTests.swift */,
+				B9FF10042F710001008B18A1 /* KeybindingTests.swift */,
+				B9FF10052F710001008B18A1 /* WindowTests.swift */,
+			);
+			path = FocusShiftTests;
+			sourceTree = "<group>";
+		};
 		B9D3F16B2F64CAEA00F265D9 = {
 			isa = PBXGroup;
 			children = (
 				B9D3F1762F64CAEA00F265D9 /* FocusShift */,
+				B9FF10202F710001008B18A1 /* FocusShiftTests */,
 				B9D3F1752F64CAEA00F265D9 /* Products */,
 				B9A1EE6C2F64CC77008B18A1 /* App */,
 				B9A1EE6F2F64CC77008B18A1 /* Application */,
@@ -185,6 +273,7 @@
 			isa = PBXGroup;
 			children = (
 				B9D3F1742F64CAEA00F265D9 /* FocusShift.app */,
+				B9FF10412F710001008B18A1 /* FocusShiftTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -214,6 +303,26 @@
 			productReference = B9D3F1742F64CAEA00F265D9 /* FocusShift.app */;
 			productType = "com.apple.product-type.application";
 		};
+		B9FF10402F710001008B18A1 /* FocusShiftTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B9FF10602F710001008B18A1 /* Build configuration list for PBXNativeTarget "FocusShiftTests" */;
+			buildPhases = (
+				B9FF10302F710001008B18A1 /* Sources */,
+				B9FF10312F710001008B18A1 /* Frameworks */,
+				B9FF10322F710001008B18A1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B9FF10502F710001008B18A1 /* PBXTargetDependency */,
+			);
+			name = FocusShiftTests;
+			packageProductDependencies = (
+			);
+			productName = FocusShiftTests;
+			productReference = B9FF10412F710001008B18A1 /* FocusShiftTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -226,6 +335,10 @@
 				TargetAttributes = {
 					B9D3F1732F64CAEA00F265D9 = {
 						CreatedOnToolsVersion = 26.3;
+					};
+					B9FF10402F710001008B18A1 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = B9D3F1732F64CAEA00F265D9;
 					};
 				};
 			};
@@ -244,12 +357,20 @@
 			projectRoot = "";
 			targets = (
 				B9D3F1732F64CAEA00F265D9 /* FocusShift */,
+				B9FF10402F710001008B18A1 /* FocusShiftTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		B9D3F1722F64CAEA00F265D9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B9FF10322F710001008B18A1 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -263,10 +384,50 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B9A1EED52F678629008B18A1 /* SettingsViewModel.swift in Sources */,
+				B9A1EEDF2F678663008B18A1 /* FocusDirection.swift in Sources */,
+				B9A1EED82F67863D008B18A1 /* ShiftFocusUseCase.swift in Sources */,
+				B9A1EED92F678643008B18A1 /* Window.swift in Sources */,
+				B9A1EEE02F678666008B18A1 /* AXWindowRepository.swift in Sources */,
+				B9A1EED62F678637008B18A1 /* KeybindingStoreProtocol.swift in Sources */,
+				B9A1EEE22F67866D008B18A1 /* UserDefaultsKeybindingStore.swift in Sources */,
+				B9A1EEDB2F67864E008B18A1 /* WindowRepositoryProtocol.swift in Sources */,
+				B9A1EEDA2F678647008B18A1 /* KeybindingMap.swift in Sources */,
+				B9A1EEDC2F678651008B18A1 /* FocusService.swift in Sources */,
+				B9A1EED12F677E33008B18A1 /* AppDelegate.swift in Sources */,
+				B9FF00022F700000008B18A1 /* Logging.swift in Sources */,
+				B9A1EEE12F678669008B18A1 /* CarbonHotkeyMonitor.swift in Sources */,
+				B9A1EED42F678623008B18A1 /* AppContainer.swift in Sources */,
+				B9A1EEDD2F67865D008B18A1 /* Keybinding.swift in Sources */,
+				B9A1EEE62F6787C2008B18A1 /* ConfigureKeybindingsUseCase.swift in Sources */,
+				B9A1EED72F67863A008B18A1 /* HotkeyMonitorProtocol.swift in Sources */,
+				B9A1EEDE2F678660008B18A1 /* KeybindingAction.swift in Sources */,
+				B9A1EE692F64CAFD008B18A1 /* FocusShiftApp.swift in Sources */,
+				B9A1EEE32F678672008B18A1 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B9FF10302F710001008B18A1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B9FF10112F710001008B18A1 /* FocusServiceTests.swift in Sources */,
+				B9FF10122F710001008B18A1 /* KeybindingMapTests.swift in Sources */,
+				B9FF10132F710001008B18A1 /* KeybindingActionTests.swift in Sources */,
+				B9FF10142F710001008B18A1 /* KeybindingTests.swift in Sources */,
+				B9FF10152F710001008B18A1 /* WindowTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B9FF10502F710001008B18A1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B9D3F1732F64CAEA00F265D9 /* FocusShift */;
+			targetProxy = B9FF10512F710001008B18A1 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		B9D3F17D2F64CAEB00F265D9 /* Debug */ = {
@@ -394,13 +555,24 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = T94GHRPBGX;
-				ENABLE_APP_SANDBOX = YES;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_LSUIElement = YES;
@@ -431,9 +603,19 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = T94GHRPBGX;
-				ENABLE_APP_SANDBOX = YES;
+				ENABLE_APP_SANDBOX = NO;
 				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_LSUIElement = YES;
@@ -455,6 +637,48 @@
 			};
 			name = Release;
 		};
+		B9FF10612F710001008B18A1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T94GHRPBGX;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = LGStudio.FocusShiftTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FocusShift.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FocusShift";
+			};
+			name = Debug;
+		};
+		B9FF10622F710001008B18A1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T94GHRPBGX;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = LGStudio.FocusShiftTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FocusShift.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FocusShift";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -472,6 +696,15 @@
 			buildConfigurations = (
 				B9D3F1802F64CAEB00F265D9 /* Debug */,
 				B9D3F1812F64CAEB00F265D9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B9FF10602F710001008B18A1 /* Build configuration list for PBXNativeTarget "FocusShiftTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B9FF10612F710001008B18A1 /* Debug */,
+				B9FF10622F710001008B18A1 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

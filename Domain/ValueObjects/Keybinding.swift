@@ -16,15 +16,15 @@ struct Keybinding: Equatable, Hashable, Codable{
     let keyCode: UInt32
     
     // Raw modifier flags (matching Carbon EventModifiers bitmask)
-    let modiferFlags: UInt32
-    
+    let modifierFlags: UInt32
+
     // Human-readable representation for display in Settings UI
     var display: String {
         var parts: [String] = []
-        if modifierFlags & 256 != 0 { parts.append("⌘") }
-        if modifierFlags & 512 != 0 { part.append("⌥") }
-        if modifierFlags & 4096 != 0 { part.append("⌃") }
-        if modifierFlags & 1    != 0 { parts.append("⇧") }
+        if modifierFlags & 256  != 0 { parts.append("⌘") }
+        if modifierFlags & 512  != 0 { parts.append("⇧") }
+        if modifierFlags & 2048 != 0 { parts.append("⌥") }
+        if modifierFlags & 4096 != 0 { parts.append("⌃") }
         
         parts.append(Self.keyCodeDisplayName(keyCode))
         return parts.joined()

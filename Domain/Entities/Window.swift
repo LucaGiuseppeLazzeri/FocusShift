@@ -6,23 +6,27 @@
 //
 
 import Foundation
+import CoreGraphics
 
-// A domain representation of visable application window
-// Intentionally free of AXUIElemt or CGWindow types
-// Thoses live in Infrastructure. Allow for a pure and testable system
+// A domain representation of a visible application window
+// Intentionally free of AXUIElement or CGWindow types
+// Those live in Infrastructure. Allows for a pure and testable system
 struct Window: Identifiable, Equatable {
-    
+
     let id: CGWindowID
-    
+
     let appName: String
-    
+
     let title: String
-    
+
     let frame: CGRect
-    
-    let isFoucsed: Bool
-    
-    var center: CGPoint{
-        CGPoint(x: frame.midX, y:frame.midY)
+
+    let isFocused: Bool
+
+    /// Front-to-back ordering. 0 = frontmost on screen.
+    let zOrder: Int
+
+    var center: CGPoint {
+        CGPoint(x: frame.midX, y: frame.midY)
     }
 }

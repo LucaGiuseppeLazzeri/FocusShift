@@ -7,29 +7,35 @@
 
 import Foundation
 
-// Final Class - "Final": No subclasses or extentions; "Class": objects to encapulate the properties and methods
 final class KeybindingMap {
-    
-//    X : Y - Dictonary of variable pairings
-    private var mapping: [KeybindingAction: Keybinding]
-    
-    init(mappings: [KeybindingAction: Keybinding] = KeybindingMap.default){
+
+    private var mappings: [KeybindingAction: Keybinding]
+
+    init(mappings: [KeybindingAction: Keybinding] = KeybindingMap.defaults) {
         self.mappings = mappings
     }
-    
-    func keybinding(for action: KeybindingAction) -> KeybindingMap? {
-        mapping[action]
+
+    func keybinding(for action: KeybindingAction) -> Keybinding? {
+        mappings[action]
     }
-    
-    func assign(_ keybindings: Keybinding, to action: KeybindingAction){
-        mapping = mappings.filter {$0.value != keybindings}
-        mappigns[action] = keybinding
+
+    func assign(_ keybinding: Keybinding, to action: KeybindingAction) {
+        mappings = mappings.filter { $0.value != keybinding }
+        mappings[action] = keybinding
     }
-    
-    func allMappings() -> [KeybindingAction: Keybinding] = [
-        .focusLeft:  Keybinding(keyCode: 123, modifierFlags: 4096 | 256), // ⌃⌘←
-        .focusRight: Keybinding(keyCode: 124, modifierFlags: 4096 | 256), // ⌃⌘→
-        .focusUp:    Keybinding(keyCode: 126, modifierFlags: 4096 | 256), // ⌃⌘↑
-        .focusDown:  Keybinding(keyCode: 125, modifierFlags: 4096 | 256), // ⌃⌘↓
+
+    func allMappings() -> [KeybindingAction: Keybinding] {
+        mappings
+    }
+
+    static let defaults: [KeybindingAction: Keybinding] = [
+        .focusLeft:  Keybinding(keyCode: 123, modifierFlags: 4096 | 256),         // Ctrl+Cmd+Left
+        .focusRight: Keybinding(keyCode: 124, modifierFlags: 4096 | 256),         // Ctrl+Cmd+Right
+        .focusUp:    Keybinding(keyCode: 126, modifierFlags: 4096 | 256),         // Ctrl+Cmd+Up
+        .focusDown:  Keybinding(keyCode: 125, modifierFlags: 4096 | 256),         // Ctrl+Cmd+Down
+        .raiseLeft:  Keybinding(keyCode: 123, modifierFlags: 4096 | 256 | 512),   // Shift+Ctrl+Cmd+Left
+        .raiseRight: Keybinding(keyCode: 124, modifierFlags: 4096 | 256 | 512),   // Shift+Ctrl+Cmd+Right
+        .raiseUp:    Keybinding(keyCode: 126, modifierFlags: 4096 | 256 | 512),   // Shift+Ctrl+Cmd+Up
+        .raiseDown:  Keybinding(keyCode: 125, modifierFlags: 4096 | 256 | 512),   // Shift+Ctrl+Cmd+Down
     ]
 }
